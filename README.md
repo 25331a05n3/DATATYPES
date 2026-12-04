@@ -1,1 +1,19 @@
 # DATATYPES
+x=5
+print(x)
+print(type(x))
+y=12.5
+print(y)
+print(type(y))
+z=2+7j
+print(z)
+print(type(z))
+a=False
+print(int(a))
+print(type(a))
+p='A'
+print(p)
+print(type(p))
+q='TEJA'
+print(q)
+print(type(q))
